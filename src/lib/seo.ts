@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { siteUrl } from './site';
 export const homeTitle = 'Pedro Silva | Business Analytics & Digital Solutions';
-export const homeDescription = 'Pedro Silva’s portfolio: business analytics, process engineering, AI and automation. Explore professional experience, digital products and research projects.';
+export const homeDescription = 'Pedro Silva, based in Porto, Portugal. Explore business intelligence, applied AI, workflow automation and process engineering through experience and projects.';
 export function pageMetadata(title: string, description: string, path: string): Metadata {
  const fullTitle = path === '/' ? title : `${title} | Pedro Silva`;
  return {

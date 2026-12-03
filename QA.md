@@ -204,3 +204,13 @@ Removed assistance qualifiers from personal-project skills and reframed FITZ aro
 
 ## SEO metadata refinement — local review
 Route-specific search/social titles, descriptions and Open Graph URLs added for all nine pages; homepage identity graph and case-study structured data added. Existing sitemap, canonicals, robots and preview asset retained. No visible text/style changes; homepage body text compared with production and matched. Production build including TypeScript, ESLint, export checker and 20 browser tests passed (9 metadata tests plus 11 existing portfolio regressions). No publication or Search Console access. See SEO.md for findings and post-deployment steps.
+
+## SEO review — 3 December 2026
+- No commit, push or deployment performed. See SEO.md for Search Console evidence and unresolved sitemap fetch diagnosis.
+- Production build, explicit TypeScript check, ESLint and both unit tests passed.
+- Production export check passed: nine routes, 256 local references, canonical URLs, robots, sitemap and full third-party notices.
+- Browser suite: 50 tests passed; subsequently added favicon HTTP/binary regression test: 1 passed. Includes all project metadata, sitemap coverage, no-JavaScript discovery, accessibility, responsive layouts, CV download and Phaser controls/navigation.
+- Existing design retained. Desktop hero screenshot inspected; desktop/mobile review captures saved in qa/seo-2026-12-03/ (ignored by Git).
+- Validation ran in /tmp/portfolio-seo-dec3 with dependencies installed from the existing lockfile because iCloud dataless dependencies blocked the original checkout. Source, tests and favicon were byte-compared with the original checkout and matched. Initial blocked/incomplete commands were not counted as passes.
+- /favicon.ico now exists locally; the corresponding live 404 will remain until owner-approved deployment.
+- All six project URLs were unknown to Google in individual Search Console inspections. No index requests or sitemap resubmissions were made in this review. Metadata changes do not guarantee indexing or resolve the unexplained sitemap processing error.

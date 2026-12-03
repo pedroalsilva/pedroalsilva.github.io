@@ -28,3 +28,41 @@ References:
 - https://support.google.com/webmasters/answer/9008080
 - https://www.linkedin.com/help/linkedin/answer/a552452
 - https://www.linkedin.com/help/linkedin/answer/a548010
+
+## Review — 3 December 2026 (local changes awaiting approval)
+
+### Observed Search Console evidence
+- Page indexing report updated 30 November: one indexed URL, zero reported excluded URLs. This is not evidence that all project URLs have been discovered.
+- Inspected all six case-study URLs individually: retail-forecasting, fitz, malibu-ecopower, marketplace-optimization, offshore-logistics, iot-automated-feeder. Each returned “URL is unknown to Google”, no referring sitemap/page and no last crawl. No content-quality rejection was reported.
+- Sitemap submitted 27 November still shows “Couldn't fetch”. Direct HTTP check on 3 December: 200, application/xml, nine URLs. Prior Google live test on 27 November fetched it successfully. Root cause remains unconfirmed; no speculative sitemap rewrite or repeated resubmission.
+- No manual actions or security issues. robots.txt shown as valid.
+- Crawl statistics updated 1 December: 38 requests, 97% HTTP 200, 3% HTTP 404; host reports no problems. The single 404 example is /favicon.ico, dated 25 November. This is not proof of the cause of the sitemap error.
+- Performance: three impressions and one click; insufficient data to infer ranking trends.
+
+### Local improvements
+- Dedicated search/social titles and descriptions for all six projects, based on existing approved content; visible headings, project descriptions and layout retained.
+- Homepage description now includes Porto, business intelligence, applied AI, automation and process engineering.
+- Case-study structured data includes the home → project breadcrumb hierarchy; no fabricated authorship, results or dates.
+- Conventional /favicon.ico generated from the existing SVG identity to address the observed 404.
+- Existing homepage and related-project HTML links retained. Added regression tests for navigation without JavaScript, exact sitemap coverage, project metadata and structured hierarchy.
+
+### Next steps after approval and deployment
+1. Confirm production metadata and /favicon.ico return the expected content.
+2. Use live URL tests on representative projects and request indexing for the approved published project URLs. Requests are not guarantees of inclusion.
+3. Recheck the sitemap report; if fetch failure persists despite live fetch success, retain the exact evidence and investigate through Search Console support. Do not treat metadata or the favicon repair as a proven sitemap fix.
+4. Review discovery and performance after crawling. Do not promise specific rankings or add speculative keywords/content.
+
+References: https://developers.google.com/search/docs/crawling-indexing/links-crawlable and https://support.google.com/webmasters/answer/7451001
+
+### Validation completed
+Production build, explicit typecheck, lint, two unit tests and static export validation passed. Browser suite: 50 passed; additional favicon regression: 1 passed. Tested from an isolated temporary copy with matching source because iCloud had offloaded local files. No deployment performed.
+
+### Search title preview (each followed by “| Pedro Silva”)
+- Retail Sales Forecasting with Machine Learning
+- FITZ — Training Platform Development
+- Malibu EcoPower — OutSystems Energy Application
+- Marketplace Purchase Optimization with Python
+- Offshore Logistics Optimization with Python
+- IoT Automated Feeder — MQTT and Node-RED
+
+Search engines may choose different displayed titles/snippets; these are the supplied metadata, not a prediction of the results page.
