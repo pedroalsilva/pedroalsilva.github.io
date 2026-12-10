@@ -17,4 +17,4 @@ Platform-specific native compiler/image binaries (`@img`, `@next/swc-*`, `@tailw
 
 ## Owner portrait
 
-The owner supplied `PedroSilva_2.jpg` for local portfolio integration. `public/images/pedro-silva-480.webp` and `pedro-silva-800.webp` are resized WebP encodings with embedded metadata removed. Appearance is unchanged; CSS frames the original at 4:5 in About. Original photographs are not copied into the repository. The owner approved this About photograph; public deployment still requires separate authorization. No AI portrait generation or retouching was used.
+The owner supplied `IMG_2127.JPG` for the December 2026 portrait refresh. `public/images/pedro-silva-480.webp` and `pedro-silva-800.webp` are resized WebP encodings with embedded metadata removed. Appearance is unchanged; CSS frames the original at 5:7 in About. Original photographs are not copied into the repository. The owner approved this replacement and its 5:7 framing for public deployment on 10 December 2026. No AI portrait generation or retouching was used.

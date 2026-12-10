@@ -214,3 +214,14 @@ Route-specific search/social titles, descriptions and Open Graph URLs added for 
 - Validation ran in /tmp/portfolio-seo-dec3 with dependencies installed from the existing lockfile because iCloud dataless dependencies blocked the original checkout. Source, tests and favicon were byte-compared with the original checkout and matched. Initial blocked/incomplete commands were not counted as passes.
 - /favicon.ico now exists locally; the corresponding live 404 will remain until owner-approved deployment.
 - All six project URLs were unknown to Google in individual Search Console inspections. No index requests or sitemap resubmissions were made in this review. Metadata changes do not guarantee indexing or resolve the unexplained sitemap processing error.
+
+
+## Portrait refresh — 10 December 2026 (local review)
+
+Replaced the About portrait with the owner-supplied IMG_2127.JPG, converted to metadata-free WebP (480px: 19,806 bytes; 800px: 45,490 bytes). No facial edits or retouching; CSS framing at 4:5, object-position 50% 65%. Updated descriptive alt text and asset provenance.
+
+Validated in an isolated copy at /tmp/portfolio-portrait-dec10 with dependencies installed from the existing lockfile: production build, TypeScript, ESLint, production export checks (9 routes, 256 references), and both branding browser tests (375px, 1440px) passed. Screenshots reviewed at both sizes and saved locally under qa/portrait-2026-12-10/. Initial sandbox browser server could not bind its port; approved rerun passed. No commit, push or deployment; owner review pending.
+
+Follow-up framing adjustment: changed the About crop from 4:5 to 5:7, preserving width and showing more original headroom and shoulders. Production build (including TypeScript) and both branding browser tests passed again; desktop and mobile captures visually reviewed under qa/portrait-2026-12-10/refined/. Still local only.
+
+Owner approved the refined portrait and authorized commit and deployment on 10 December 2026. Online desktop/mobile verification follows the GitHub Pages deployment.

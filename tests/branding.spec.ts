@@ -3,7 +3,7 @@ for (const width of [375, 1440]) {
   test(`portrait and approved email at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 1000 });
     await page.goto('/');
-    const portrait = page.getByRole('img', { name: 'Pedro Silva smiling in a burgundy sweatshirt' });
+    const portrait = page.getByRole('img', { name: 'Pedro Silva smiling against a dark background' });
     await portrait.scrollIntoViewIfNeeded();
     await expect(portrait).toBeVisible();
     await expect.poll(() => portrait.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true);

@@ -11,7 +11,7 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.button:hover,.project-card:hover{transform:none}}
 .hero-map{transform:perspective(900px) rotateX(22deg) rotateZ(-8deg) scale(.9);margin:16px 0}
 
-.about-portrait{margin:32px 0 0;max-width:320px}.about-portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;border-radius:12px;border:1px solid var(--border)}.about-portrait figcaption{margin-top:10px;color:var(--muted);font-size:.75rem;font-family:var(--mono)}
+.about-portrait{margin:32px 0 0;max-width:320px}.about-portrait img{display:block;width:100%;height:auto;aspect-ratio:5/7;object-fit:cover;object-position:50% 65%;border-radius:12px;border:1px solid var(--border)}.about-portrait figcaption{margin-top:10px;color:var(--muted);font-size:.75rem;font-family:var(--mono)}
 
 /* Identity and applied work: same palette, clearer editorial hierarchy. */
 .hero .hero-position{font-family:var(--heading);font-size:clamp(1.15rem,2vw,1.65rem);line-height:1.45;color:var(--text);margin-top:22px;letter-spacing:-.025em}.hero .hero-concept{color:var(--accent);font-size:1rem;margin-top:24px}.hero .hero-description{margin-top:12px}.hero .hero-ai-link{order:3;flex-basis:100%;margin-top:2px}.hero .hero-signature{margin-top:24px}.hero-name-dot{color:var(--accent)}
